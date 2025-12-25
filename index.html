@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nama Kamu — Web Developer</title>
+  <meta name="description" content="CV Web — Nama Kamu, Web Developer. Pengalaman, proyek, skill, dan kontak." />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Open Graph (biar kalau dishare keliatan niat) -->
+  <meta property="og:title" content="Nama Kamu — Web Developer" />
+  <meta property="og:description" content="CV Web — pengalaman, proyek, skill, dan kontak." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text">CV Web</span>
+      </div>
+
+      <nav class="nav" aria-label="Navigasi">
+        <a href="#about">Tentang</a>
+        <a href="#experience">Pengalaman</a>
+        <a href="#projects">Proyek</a>
+        <a href="#skills">Skill</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+
+      <div class="actions">
+        <button class="btn btn--ghost" id="themeBtn" type="button" aria-label="Toggle tema">
+          <span class="btn__icon" aria-hidden="true">◐</span>
+          <span class="btn__text">Tema</span>
+        </button>
+        <button class="btn" id="printBtn" type="button">
+          <span class="btn__icon" aria-hidden="true">⎙</span>
+          <span class="btn__text">Download PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <!-- HERO -->
+    <section class="hero" id="about">
+      <div class="hero__card">
+        <div class="hero__left">
+          <p class="badge">Web Developer • Fullstack</p>
+          <h1 class="title">Nama Kamu</h1>
+          <p class="subtitle">
+            Fullstack Web Developer yang fokus ke <b>performant UI</b>, API yang rapi,
+            dan sistem yang bisa di-maintain tanpa ritual mistis.
+          </p>
+
+          <ul class="meta" role="list">
+            <li><span class="meta__k">Lokasi</span><span class="meta__v">Jakarta, Indonesia</span></li>
+            <li><span class="meta__k">Email</span>
+              <span class="meta__v">
+                <button class="linklike" type="button" data-copy="email">nama@email.com</button>
+              </span>
+            </li>
+            <li><span class="meta__k">GitHub</span><span class="meta__v"><a href="#" target="_blank" rel="noreferrer">github.com/username</a></span></li>
+            <li><span class="meta__k">LinkedIn</span><span class="meta__v"><a href="#" target="_blank" rel="noreferrer">linkedin.com/in/username</a></span></li>
+          </ul>
+
+          <div class="cta">
+            <a class="btn" href="#projects">Lihat Proyek</a>
+            <a class="btn btn--ghost" href="#contact">Kontak</a>
+          </div>
+        </div>
+
+        <aside class="hero__right" aria-label="Ringkasan cepat">
+          <div class="profile">
+            <!-- Pakai foto kalau mau. Kalau tidak, aman. -->
+            <img src="./assets/profile.jpg" alt="Foto Nama Kamu" onerror="this.style.display='none'" />
+            <div class="profile__placeholder" aria-hidden="true">NK</div>
+          </div>
+
+          <div class="quick">
+            <div class="quick__item">
+              <div class="quick__num">3+</div>
+              <div class="quick__label">Tahun ngoding</div>
+            </div>
+            <div class="quick__item">
+              <div class="quick__num">15+</div>
+              <div class="quick__label">Proyek selesai</div>
+            </div>
+            <div class="quick__item">
+              <div class="quick__num">5+</div>
+              <div class="quick__label">Stack utama</div>
+            </div>
+          </div>
+
+          <div class="highlights">
+            <h2 class="h2">Fokus</h2>
+            <ul class="bullets">
+              <li>Frontend: React/Vue, UI system, aksesibilitas</li>
+              <li>Backend: REST API, auth/JWT, database design</li>
+              <li>DevOps ringan: Docker, CI/CD basic, logging</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SUMMARY -->
+    <section class="section">
+      <div class="section__head">
+        <h2 class="h2">Ringkasan</h2>
+        <p class="muted">2-4 kalimat. Jangan jadi novel.</p>
+      </div>
+      <div class="card">
+        <p>
+          Saya Web Developer dengan minat kuat di pengembangan produk end-to-end:
+          dari UI, integrasi API, hingga deployment. Terbiasa bekerja dengan
+          arsitektur yang jelas, codebase yang rapi, dan kolaborasi tim.
+          Target saya: bikin sistem yang cepat, aman, dan gampang dirawat.
+        </p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section__head">
+        <h2 class="h2">Pengalaman</h2>
+        <p class="muted">Tulis impact. Bukan daftar “tugas harian”.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl card">
+          <header class="tl__head">
+            <div>
+              <h3 class="h3">Fullstack Developer</h3>
+              <p class="tl__sub">Nama Perusahaan • Full-time</p>
+            </div>
+            <div class="tl__meta">Jan 2024 – Sekarang</div>
+          </header>
+          <ul class="bullets">
+            <li>Membangun dashboard dengan performa lebih baik (TTI turun ~30%).</li>
+            <li>Mendesain REST API + auth JWT + role-based access.</li>
+            <li>Menulis komponen reusable + UI consistency (design system mini).</li>
+          </ul>
+          <p class="stackline"><b>Stack:</b> React/Vue, Node/CI4, MySQL/Postgres, Docker</p>
+        </article>
+
+        <article class="tl card">
+          <header class="tl__head">
+            <div>
+              <h3 class="h3">Freelance Web Developer</h3>
+              <p class="tl__sub">Client UMKM • Project-based</p>
+            </div>
+            <div class="tl__meta">2022 – 2023</div>
+          </header>
+          <ul class="bullets">
+            <li>Migrasi website ke stack modern dan meningkatkan skor Lighthouse.</li>
+            <li>Integrasi payment / invoice PDF / laporan penjualan.</li>
+          </ul>
+          <p class="stackline"><b>Stack:</b> Laravel/CI4, Bootstrap/Tailwind, MySQL</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__head">
+        <h2 class="h2">Proyek Pilihan</h2>
+        <p class="muted">3-6 proyek. Pilih yang paling menjual, bukan paling banyak.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card proj">
+          <div class="proj__head">
+            <h3 class="h3">Nama Project A</h3>
+            <span class="tag">Open Source / Portfolio</span>
+          </div>
+          <p class="muted">
+            Deskripsi singkat 1-2 kalimat: masalah apa, solusi apa, hasil apa.
+          </p>
+          <ul class="bullets">
+            <li>Fitur: auth, CRUD, laporan PDF, pagination, role admin/user</li>
+            <li>Impact: waktu proses turun, UX lebih rapi, error berkurang</li>
+          </ul>
+          <div class="proj__foot">
+            <a class="link" href="#" target="_blank" rel="noreferrer">Demo</a>
+            <a class="link" href="#" target="_blank" rel="noreferrer">Repo</a>
+          </div>
+        </article>
+
+        <article class="card proj">
+          <div class="proj__head">
+            <h3 class="h3">Nama Project B</h3>
+            <span class="tag">Client</span>
+          </div>
+          <p class="muted">
+            Landing page + admin panel + laporan penjualan.
+          </p>
+          <ul class="bullets">
+            <li>Optimasi performa dan SEO on-page</li>
+            <li>Integrasi API + validasi + logging basic</li>
+          </ul>
+          <div class="proj__foot">
+            <a class="link" href="#" target="_blank" rel="noreferrer">Case Study</a>
+          </div>
+        </article>
+
+        <article class="card proj">
+          <div class="proj__head">
+            <h3 class="h3">Nama Project C</h3>
+            <span class="tag">Experiment</span>
+          </div>
+          <p class="muted">
+            Sistem kecil untuk latihan arsitektur, testing, dan deployment.
+          </p>
+          <ul class="bullets">
+            <li>Unit test untuk service layer</li>
+            <li>Docker Compose untuk local dev</li>
+          </ul>
+          <div class="proj__foot">
+            <a class="link" href="#" target="_blank" rel="noreferrer">Repo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section__head">
+        <h2 class="h2">Skill</h2>
+        <p class="muted">Tag biar kebaca cepat.</p>
+      </div>
+
+      <div class="card">
+        <div class="skillgroup">
+          <h3 class="h3">Frontend</h3>
+          <div class="tags">
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">TypeScript</span>
+            <span class="pill">React</span>
+            <span class="pill">Vue</span>
+            <span class="pill">Tailwind</span>
+            <span class="pill">Accessibility</span>
+          </div>
+        </div>
+
+        <div class="skillgroup">
+          <h3 class="h3">Backend</h3>
+          <div class="tags">
+            <span class="pill">Node.js</span>
+            <span class="pill">PHP (CI4/Laravel)</span>
+            <span class="pill">REST API</span>
+            <span class="pill">JWT</span>
+            <span class="pill">RBAC</span>
+          </div>
+        </div>
+
+        <div class="skillgroup">
+          <h3 class="h3">Database & Tools</h3>
+          <div class="tags">
+            <span class="pill">MySQL</span>
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">Git</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Postman</span>
+            <span class="pill">CI/CD basic</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section">
+      <div class="section__head">
+        <h2 class="h2">Pendidikan</h2>
+        <p class="muted">Singkat saja.</p>
+      </div>
+      <div class="card">
+        <div class="row">
+          <div>
+            <h3 class="h3">S1 Teknik Informatika</h3>
+            <p class="muted">Universitas X</p>
+          </div>
+          <div class="muted">2022 – 2026</div>
+        </div>
+        <ul class="bullets">
+          <li>Fokus: Web Development, Software Engineering, Data</li>
+          <li>Aktivitas: project-based learning, kerja tim</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="section__head">
+        <h2 class="h2">Kontak</h2>
+        <p class="muted">Biar orang bisa ngajak kerja. Konsep yang radikal, memang.</p>
+      </div>
+      <div class="card contact">
+        <div class="contact__left">
+          <p class="muted">Email</p>
+          <p class="contact__val">
+            <button class="linklike" type="button" data-copy="email">nama@email.com</button>
+          </p>
+
+          <p class="muted">WhatsApp</p>
+          <p class="contact__val"><a href="#" target="_blank" rel="noreferrer">+62 8xx-xxxx-xxxx</a></p>
+
+          <p class="muted">Portfolio</p>
+          <p class="contact__val"><a href="#" target="_blank" rel="noreferrer">namakamu.dev</a></p>
+        </div>
+
+        <form class="contact__right" onsubmit="return false" aria-label="Catatan">
+          <label class="label">
+            Catatan singkat (opsional)
+            <textarea class="textarea" placeholder="Contoh: Saya tersedia untuk freelance / full-time."></textarea>
+          </label>
+          <p class="muted small">
+            Form ini cuma pajangan (tanpa backend). Kalau mau beneran kirim email, bikin endpoint atau pakai service.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer muted">
+      <p>© <span id="year"></span> Nama Kamu • Built with HTML/CSS/JS (tanpa drama framework)</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
